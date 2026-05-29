@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ext.xsl"?>
+<movies>
+    <movie mid="m1">
+        <title >Dangal</title>
+        <genre>Sports Drama</genre>
+    </movie>
+    <movie mid="m2">
+        <title>3 Idiots</title>
+        <genre>Comedy Drama</genre>
+    </movie>
+    <movie mid="m3">
+        <title>Pathaan</title>
+        <genre>Action Thriller</genre>
+    </movie>
+    <movie mid="m46">
+        <title>Drishyam2</title>
+        <genre>Mystry Thriller</genre>
+    </movie>
+</movies>

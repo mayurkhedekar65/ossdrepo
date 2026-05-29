@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <!ELEMENT movies (movie+)>
+    <!ELEMENT movie (title , genre)>
+    <!ATTLIST movie mid ID #REQUIRED>
+    <!ELEMENT title (#PCDATA)>
+    <!ELEMENT genre (#PCDATA)>
